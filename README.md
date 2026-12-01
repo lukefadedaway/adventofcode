@@ -10,8 +10,14 @@ The graphic below has been created with [aoc-tiles](.pre-commit-config.yaml) scr
 
 <!-- AOC TILES BEGIN -->
 <h1 align="center">
-  Advent of Code - 131/534 ⭐
+  Advent of Code - 133/552 ⭐
 </h1>
+<h1 align="center">
+  2026 - 2 ⭐ - Python
+</h1>
+<a href="2026/Day 1/sol.py">
+  <img src=".aoc_tiles/tiles/2026/01.png" width="203px">
+</a>
 <h1 align="center">
   2025 - 24 ⭐ - Python
 </h1>
